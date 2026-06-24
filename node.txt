@@ -1,0 +1,13 @@
+old way - client component 
+
+new way - server component
+
+faster loading 
+beteer seo
+smaller bundle size
+
+import Link from "next/link";
+
+<Link href="/about">About</Link>
+
+[] 
